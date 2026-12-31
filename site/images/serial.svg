@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-Hant" viewBox="0 0 720 340" width="720" height="340" font-family="'Microsoft JhengHei UI','Microsoft JhengHei','PingFang TC','Noto Sans TC','Noto Sans CJK TC',sans-serif"><title>示意圖：序列埠輸出，藍色是工具的訊息，黑色是板子的輸出</title><style>text{white-space:pre}.m{font-family:'Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace,'Microsoft JhengHei UI','PingFang TC','Noto Sans TC'}</style><rect x="0" y="0" width="720" height="340" fill="#E4E9E7"/>
+<text x="20" y="36" font-size="16" fill="#16241F" font-weight="600">序列埠輸出</text>
+<rect x="618.5" y="16.5" width="81" height="29" fill="#FAFBFA" stroke="#9FADA7" stroke-width="1" rx="4"/>
+<text x="659" y="35.8" font-size="13" fill="#16241F" text-anchor="middle">重新啟動</text>
+<rect x="530.5" y="16.5" width="81" height="29" fill="#FAFBFA" stroke="#9FADA7" stroke-width="1" rx="4"/>
+<text x="571" y="35.8" font-size="13" fill="#16241F" text-anchor="middle">中斷程式</text>
+<rect x="468.5" y="16.5" width="55" height="29" fill="#FAFBFA" stroke="#9FADA7" stroke-width="1" rx="4"/>
+<text x="496" y="35.8" font-size="13" fill="#16241F" text-anchor="middle">清除</text>
+<rect x="382.5" y="22.5" width="17" height="17" fill="#0E4F3F" stroke="#0E4F3F" stroke-width="1" rx="3"/>
+<path d="M386.5 31.5l3 3l6 -6.5" stroke="#fff" stroke-width="2" fill="none"/>
+<text x="407" y="36" font-size="13" fill="#16241F">自動捲動</text>
+<rect x="20.5" y="54.5" width="679" height="229" fill="#FAFBFA" stroke="#C3CDC8" stroke-width="1"/>
+<text x="28" y="75" font-size="13" fill="#16241F" class="m">溫度 24.7 濕度 58.1</text>
+<text x="28" y="94" font-size="13" fill="#16241F" class="m">溫度 24.7 濕度 58.0</text>
+<text x="28" y="113" font-size="13" fill="#16241F" class="m">Traceback (most recent call last):</text>
+<text x="28" y="132" font-size="13" fill="#16241F" class="m">  File &quot;main.py&quot;, line 12, in &lt;module&gt;</text>
+<text x="28" y="151" font-size="13" fill="#16241F" class="m">KeyboardInterrupt:</text>
+<text x="28" y="170" font-size="13" fill="#16241F" class="m">&gt;&gt;&gt; sensor.temperature()</text>
+<text x="28" y="189" font-size="13" fill="#16241F" class="m">24.7</text>
+<text x="28" y="208" font-size="13" fill="#16241F" class="m">&gt;&gt;&gt; </text>
+<text x="28" y="227" font-size="13" fill="#33708F" class="m">執行 /main.py</text>
+<text x="28" y="246" font-size="13" fill="#16241F" class="m">溫度 24.8 濕度 57.9</text>
+<rect x="20" y="292" width="616" height="32" fill="#FAFBFA" stroke="#0E4F3F" stroke-width="2" rx="4"/>
+<text x="31" y="313" font-size="14" fill="#16241F" class="m">sensor.humidity()</text>
+<rect x="644.5" y="293.5" width="55" height="29" fill="#FAFBFA" stroke="#9FADA7" stroke-width="1" rx="4"/>
+<text x="672" y="312.8" font-size="13" fill="#16241F" text-anchor="middle">傳送</text>
+<rect x="0.5" y="0.5" width="719" height="339" fill="none" stroke="#9FADA7" stroke-width="1"/></svg>

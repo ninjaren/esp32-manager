@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-Hant" viewBox="0 0 400 600" width="400" height="600" font-family="'Microsoft JhengHei UI','Microsoft JhengHei','PingFang TC','Noto Sans TC','Noto Sans CJK TC',sans-serif"><title>示意圖：檔案頁，上面是板子上的檔案，下面是編輯器</title><style>text{white-space:pre}.m{font-family:'Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace,'Microsoft JhengHei UI','PingFang TC','Noto Sans TC'}</style><rect x="0" y="0" width="400" height="600" fill="#E4E9E7"/>
+<text x="16" y="44" font-size="24" fill="#16241F" font-weight="700">檔案</text>
+<rect x="328.5" y="20.5" width="55" height="29" fill="#FAFBFA" stroke="#9FADA7" stroke-width="1" rx="4"/>
+<text x="356" y="39.8" font-size="13" fill="#16241F" text-anchor="middle">執行</text>
+<rect x="225.5" y="20.5" width="94" height="29" fill="#0E4F3F" stroke="#0E4F3F" stroke-width="1" rx="4"/>
+<text x="272.5" y="39.8" font-size="13" fill="#FFFFFF" text-anchor="middle">儲存到板子</text>
+<rect x="16.5" y="66.5" width="367" height="189" fill="#FAFBFA" stroke="#C3CDC8" stroke-width="1"/>
+<text x="25" y="86" font-size="13" fill="#51625B">名稱</text>
+<text x="302" y="86" font-size="13" fill="#51625B">大小</text>
+<path d="M17 96.5L383 96.5" stroke="#C3CDC8" stroke-width="1" fill="none"/>
+<path d="M27 110l4 4l4 -4" stroke="#51625B" stroke-width="1.5" fill="none"/>
+<path d="M46 106h5l2 2h7v10h-14z" fill="#C79A3B"/>
+<text x="66" y="117" font-size="13.5" fill="#16241F">data</text>
+<path d="M67.5 130.5h7l3 3v11h-10z" fill="#fff" stroke="#9FADA7"/>
+<text x="302" y="142" font-size="13.5" fill="#16241F">3.2 KB</text>
+<text x="86" y="142" font-size="13.5" fill="#16241F">log.csv</text>
+<path d="M47.5 155.5h7l3 3v11h-10z" fill="#fff" stroke="#9FADA7"/>
+<text x="302" y="167" font-size="13.5" fill="#16241F">182 B</text>
+<text x="66" y="167" font-size="13.5" fill="#16241F">boot.py</text>
+<path d="M47.5 180.5h7l3 3v11h-10z" fill="#fff" stroke="#9FADA7"/>
+<text x="302" y="192" font-size="13.5" fill="#16241F">171 B</text>
+<text x="66" y="192" font-size="13.5" fill="#16241F">esp32_config.json</text>
+<path d="M47.5 205.5h7l3 3v11h-10z" fill="#fff" stroke="#9FADA7"/>
+<text x="302" y="217" font-size="13.5" fill="#16241F">1.5 KB</text>
+<text x="66" y="217" font-size="13.5" fill="#16241F">esp32_setup.py</text>
+<rect x="17" y="225" width="366" height="25" fill="#0E4F3F"/>
+<path d="M47.5 230.5h7l3 3v11h-10z" fill="none" stroke="#fff"/>
+<text x="302" y="242" font-size="13.5" fill="#fff">218 B</text>
+<text x="66" y="242" font-size="13.5" fill="#fff">main.py</text>
+<rect x="16.5" y="302.5" width="367" height="281" fill="#FAFBFA" stroke="#C3CDC8" stroke-width="1"/>
+<rect x="16.5" y="270.5" width="157" height="32" fill="#FAFBFA" stroke="#C3CDC8" stroke-width="1"/>
+<rect x="17" y="300" width="156" height="4" fill="#FAFBFA"/>
+<text x="27" y="291" font-size="13.5" fill="#16241F">main.py（未儲存）</text>
+<path d="M154 282l8 8m0 -8l-8 8" stroke="#51625B" stroke-width="1.4"/>
+<rect x="17" y="303" width="42" height="280" fill="#EEF2F0"/>
+<text x="50" y="325" font-size="14" fill="#7C8C85" text-anchor="end" class="m">1</text>
+<text x="66" y="325" font-size="14" fill="#16241F" class="m"><tspan fill="#0E4F3F" font-weight="600">import</tspan><tspan fill="#16241F"> time</tspan></text>
+<text x="50" y="345" font-size="14" fill="#7C8C85" text-anchor="end" class="m">2</text>
+<text x="66" y="345" font-size="14" fill="#16241F" class="m"><tspan fill="#0E4F3F" font-weight="600">import</tspan><tspan fill="#16241F"> dht</tspan></text>
+<text x="50" y="365" font-size="14" fill="#7C8C85" text-anchor="end" class="m">3</text>
+<text x="66" y="365" font-size="14" fill="#16241F" class="m"><tspan fill="#0E4F3F" font-weight="600">from</tspan><tspan fill="#16241F"> machine </tspan><tspan fill="#0E4F3F" font-weight="600">import</tspan><tspan fill="#16241F"> Pin</tspan></text>
+<text x="50" y="385" font-size="14" fill="#7C8C85" text-anchor="end" class="m">4</text>
+<text x="50" y="405" font-size="14" fill="#7C8C85" text-anchor="end" class="m">5</text>
+<text x="66" y="405" font-size="14" fill="#16241F" class="m"><tspan fill="#16241F">sensor = dht.DHT22(Pin(</tspan><tspan fill="#A8322A">4</tspan><tspan fill="#16241F">))</tspan></text>
+<text x="50" y="425" font-size="14" fill="#7C8C85" text-anchor="end" class="m">6</text>
+<text x="50" y="445" font-size="14" fill="#7C8C85" text-anchor="end" class="m">7</text>
+<text x="66" y="445" font-size="14" fill="#16241F" class="m"><tspan fill="#0E4F3F" font-weight="600">while</tspan><tspan fill="#16241F"> </tspan><tspan fill="#0E4F3F" font-weight="600">True</tspan><tspan fill="#16241F">:</tspan></text>
+<text x="50" y="465" font-size="14" fill="#7C8C85" text-anchor="end" class="m">8</text>
+<text x="66" y="465" font-size="14" fill="#16241F" class="m"><tspan fill="#16241F">    sensor.measure()</tspan></text>
+<text x="50" y="485" font-size="14" fill="#7C8C85" text-anchor="end" class="m">9</text>
+<text x="66" y="485" font-size="14" fill="#16241F" class="m"><tspan fill="#16241F">    t = sensor.temperature()</tspan></text>
+<text x="50" y="505" font-size="14" fill="#7C8C85" text-anchor="end" class="m">10</text>
+<text x="66" y="505" font-size="14" fill="#16241F" class="m"><tspan fill="#16241F">    h = sensor.humidity()</tspan></text>
+<text x="50" y="525" font-size="14" fill="#16241F" text-anchor="end" class="m">11</text>
+<text x="66" y="525" font-size="14" fill="#16241F" class="m"><tspan fill="#16241F">    print(</tspan><tspan fill="#8A5A00">&#x27;溫度&#x27;</tspan><tspan fill="#16241F">, t, </tspan><tspan fill="#8A5A00">&#x27;濕度&#x27;</tspan><tspan fill="#16241F">, h)</tspan></text>
+<text x="50" y="545" font-size="14" fill="#7C8C85" text-anchor="end" class="m">12</text>
+<text x="66" y="545" font-size="14" fill="#16241F" class="m"><tspan fill="#16241F">    time.sleep(</tspan><tspan fill="#A8322A">2</tspan><tspan fill="#16241F">)</tspan></text>
+<rect x="0.5" y="0.5" width="399" height="599" fill="none" stroke="#9FADA7" stroke-width="1"/></svg>

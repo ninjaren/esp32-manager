@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ESP32 管理工具：查狀態、改設定、編檔案、燒韌體</title>
+<meta name="description" content="Windows 桌面程式。用 USB 接上 ESP32 開發板，就能查看晶片資訊、設定 Wi-Fi、編輯板子上的 MicroPython 程式、燒錄與備份韌體。">
+<meta name="theme-color" content="#E4E9E7">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ESP32 管理工具">
+<meta property="og:description" content="查狀態、改設定、編檔案、燒韌體，一個視窗做完。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+
+<div class="hero">
+  <header class="wrap top">
+    <p class="name">ESP32 管理工具</p>
+    <nav aria-label="頁面導覽">
+      <a href="#window">功能</a>
+      <a href="#effects">對板子的影響</a>
+      <a href="#start">開始使用</a>
+      <a href="#progress">目前進度</a>
+    </nav>
+  </header>
+
+  <div class="wrap intro">
+    <h1><span>查狀態、改設定、</span><span>編檔案、燒韌體，</span><span>一個視窗做完</span></h1>
+    <p>ESP32 管理工具是 Windows 上的桌面程式。用 USB 接上開發板就能操作，不用記指令，介面和錯誤說明都是中文。</p>
+  </div>
+
+  <div class="wrap board">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><style>#devkit text{font:600 10px var(--silk);fill:#fff;text-anchor:middle}#devkit .big{font-size:19px;fill:#16241F;text-anchor:start;opacity:var(--module-name,1)}#devkit .in{font-size:15px;fill:#51625B}#devkit .silk{font-size:12px}</style>
+<symbol id="devkit" viewBox="0 0 640 328" overflow="visible">
+<rect width="640" height="328" rx="7" fill="#0E4F3F"/>
+<circle cx="51.0" cy="14" r="8.5" fill="#C79A3B"/><circle cx="51.0" cy="14" r="4" fill="#16241F"/><text x="51.0" y="38">GND</text>
+<circle cx="80.9" cy="14" r="8.5" fill="#C79A3B"/><circle cx="80.9" cy="14" r="4" fill="#16241F"/><text x="80.9" y="38">23</text>
+<circle cx="110.8" cy="14" r="8.5" fill="#C79A3B"/><circle cx="110.8" cy="14" r="4" fill="#16241F"/><text x="110.8" y="38">22</text>
+<circle cx="140.7" cy="14" r="8.5" fill="#C79A3B"/><circle cx="140.7" cy="14" r="4" fill="#16241F"/><text x="140.7" y="38">TX</text>
+<circle cx="170.6" cy="14" r="8.5" fill="#C79A3B"/><circle cx="170.6" cy="14" r="4" fill="#16241F"/><text x="170.6" y="38">RX</text>
+<circle cx="200.5" cy="14" r="8.5" fill="#C79A3B"/><circle cx="200.5" cy="14" r="4" fill="#16241F"/><text x="200.5" y="38">21</text>
+<circle cx="230.4" cy="14" r="8.5" fill="#C79A3B"/><circle cx="230.4" cy="14" r="4" fill="#16241F"/><text x="230.4" y="38">GND</text>
+<circle cx="260.3" cy="14" r="8.5" fill="#C79A3B"/><circle cx="260.3" cy="14" r="4" fill="#16241F"/><text x="260.3" y="38">19</text>
+<circle cx="290.2" cy="14" r="8.5" fill="#C79A3B"/><circle cx="290.2" cy="14" r="4" fill="#16241F"/><text x="290.2" y="38">18</text>
+<circle cx="320.1" cy="14" r="8.5" fill="#C79A3B"/><circle cx="320.1" cy="14" r="4" fill="#16241F"/><text x="320.1" y="38">5</text>
+<circle cx="350.0" cy="14" r="8.5" fill="#C79A3B"/><circle cx="350.0" cy="14" r="4" fill="#16241F"/><text x="350.0" y="38">17</text>
+<circle cx="379.9" cy="14" r="8.5" fill="#C79A3B"/><circle cx="379.9" cy="14" r="4" fill="#16241F"/><text x="379.9" y="38">16</text>
+<circle cx="409.8" cy="14" r="8.5" fill="#C79A3B"/><circle cx="409.8" cy="14" r="4" fill="#16241F"/><text x="409.8" y="38">4</text>
+<circle cx="439.7" cy="14" r="8.5" fill="#C79A3B"/><circle cx="439.7" cy="14" r="4" fill="#16241F"/><text x="439.7" y="38">0</text>
+<circle cx="469.6" cy="14" r="8.5" fill="#C79A3B"/><circle cx="469.6" cy="14" r="4" fill="#16241F"/><text x="469.6" y="38">2</text>
+<circle cx="499.5" cy="14" r="8.5" fill="#C79A3B"/><circle cx="499.5" cy="14" r="4" fill="#16241F"/><text x="499.5" y="38">15</text>
+<circle cx="529.4" cy="14" r="8.5" fill="#C79A3B"/><circle cx="529.4" cy="14" r="4" fill="#16241F"/><text x="529.4" y="38">D1</text>
+<circle cx="559.3" cy="14" r="8.5" fill="#C79A3B"/><circle cx="559.3" cy="14" r="4" fill="#16241F"/><text x="559.3" y="38">D0</text>
+<circle cx="589.2" cy="14" r="8.5" fill="#C79A3B"/><circle cx="589.2" cy="14" r="4" fill="#16241F"/><text x="589.2" y="38">CLK</text>
+<circle cx="51.0" cy="314" r="8.5" fill="#C79A3B"/><circle cx="51.0" cy="314" r="4" fill="#16241F"/><text x="51.0" y="299">3V3</text>
+<circle cx="80.9" cy="314" r="8.5" fill="#C79A3B"/><circle cx="80.9" cy="314" r="4" fill="#16241F"/><text x="80.9" y="299">EN</text>
+<circle cx="110.8" cy="314" r="8.5" fill="#C79A3B"/><circle cx="110.8" cy="314" r="4" fill="#16241F"/><text x="110.8" y="299">VP</text>
+<circle cx="140.7" cy="314" r="8.5" fill="#C79A3B"/><circle cx="140.7" cy="314" r="4" fill="#16241F"/><text x="140.7" y="299">VN</text>
+<circle cx="170.6" cy="314" r="8.5" fill="#C79A3B"/><circle cx="170.6" cy="314" r="4" fill="#16241F"/><text x="170.6" y="299">34</text>
+<circle cx="200.5" cy="314" r="8.5" fill="#C79A3B"/><circle cx="200.5" cy="314" r="4" fill="#16241F"/><text x="200.5" y="299">35</text>
+<circle cx="230.4" cy="314" r="8.5" fill="#C79A3B"/><circle cx="230.4" cy="314" r="4" fill="#16241F"/><text x="230.4" y="299">32</text>
+<circle cx="260.3" cy="314" r="8.5" fill="#C79A3B"/><circle cx="260.3" cy="314" r="4" fill="#16241F"/><text x="260.3" y="299">33</text>
+<circle cx="290.2" cy="314" r="8.5" fill="#C79A3B"/><circle cx="290.2" cy="314" r="4" fill="#16241F"/><text x="290.2" y="299">25</text>
+<circle cx="320.1" cy="314" r="8.5" fill="#C79A3B"/><circle cx="320.1" cy="314" r="4" fill="#16241F"/><text x="320.1" y="299">26</text>
+<circle cx="350.0" cy="314" r="8.5" fill="#C79A3B"/><circle cx="350.0" cy="314" r="4" fill="#16241F"/><text x="350.0" y="299">27</text>
+<circle cx="379.9" cy="314" r="8.5" fill="#C79A3B"/><circle cx="379.9" cy="314" r="4" fill="#16241F"/><text x="379.9" y="299">14</text>
+<circle cx="409.8" cy="314" r="8.5" fill="#C79A3B"/><circle cx="409.8" cy="314" r="4" fill="#16241F"/><text x="409.8" y="299">12</text>
+<circle cx="439.7" cy="314" r="8.5" fill="#C79A3B"/><circle cx="439.7" cy="314" r="4" fill="#16241F"/><text x="439.7" y="299">GND</text>
+<circle cx="469.6" cy="314" r="8.5" fill="#C79A3B"/><circle cx="469.6" cy="314" r="4" fill="#16241F"/><text x="469.6" y="299">13</text>
+<circle cx="499.5" cy="314" r="8.5" fill="#C79A3B"/><circle cx="499.5" cy="314" r="4" fill="#16241F"/><text x="499.5" y="299">D2</text>
+<circle cx="529.4" cy="314" r="8.5" fill="#C79A3B"/><circle cx="529.4" cy="314" r="4" fill="#16241F"/><text x="529.4" y="299">D3</text>
+<circle cx="559.3" cy="314" r="8.5" fill="#C79A3B"/><circle cx="559.3" cy="314" r="4" fill="#16241F"/><text x="559.3" y="299">CMD</text>
+<circle cx="589.2" cy="314" r="8.5" fill="#C79A3B"/><circle cx="589.2" cy="314" r="4" fill="#16241F"/><text x="589.2" y="299">5V</text>
+<rect x="0" y="58" width="304" height="212" fill="#0A3B2F"/>
+<path d="M84 58h212M84 270h212" stroke="#C79A3B" stroke-width="7" stroke-dasharray="7 8.1"/>
+<path d="M58 250V78H14v26h30v22H14v26h30v22H14v26h30v22H14v28" fill="none" stroke="#C79A3B" stroke-width="6"/>
+<rect x="78" y="70" width="214" height="188" rx="3" fill="#C6CFCB"/><rect x="83" y="75" width="204" height="178" rx="2" fill="#D6DDDA"/>
+<text x="170" y="101" class="big" fill="#16241F">WROOM-32</text>
+<rect x="102" y="122" width="88" height="88" fill="none" stroke="#51625B" stroke-width="1.5" stroke-dasharray="5 4"/><rect x="208" y="150" width="68" height="60" fill="none" stroke="#51625B" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="146" y="171" class="in">晶片</text><text x="242" y="185" class="in">flash</text>
+<path d="M424 148h62M424 160h62M424 172h62M424 184h62M437 133v62M449 133v62M461 133v62M473 133v62" stroke="#AEB9B4" stroke-width="4"/><rect x="430" y="139" width="50" height="50" fill="#1F2A27"/><circle cx="438" cy="147" r="2.5" fill="#6F7F78"/>
+<rect x="352" y="196" width="46" height="40" fill="#1F2A27"/><path d="M358 240v8M375 240v8M392 240v8M375 184v10" stroke="#AEB9B4" stroke-width="7"/>
+<rect x="336" y="90" width="20" height="10" fill="#D9DEDB"/><rect x="341" y="90" width="10" height="10" fill="#8A6A3A"/>
+<rect x="336" y="112" width="20" height="10" fill="#D9DEDB"/><rect x="341" y="112" width="10" height="10" fill="#8A6A3A"/>
+<rect x="372" y="90" width="20" height="10" fill="#D9DEDB"/><rect x="377" y="90" width="10" height="10" fill="#8A6A3A"/>
+<rect x="520" y="210" width="20" height="10" fill="#D9DEDB"/><rect x="525" y="210" width="10" height="10" fill="#8A6A3A"/>
+<rect x="520" y="232" width="20" height="10" fill="#D9DEDB"/><rect x="525" y="232" width="10" height="10" fill="#8A6A3A"/>
+<rect x="430" y="222" width="20" height="10" fill="#D9DEDB"/><rect x="435" y="222" width="10" height="10" fill="#8A6A3A"/>
+<rect x="456" y="222" width="20" height="10" fill="#D9DEDB"/><rect x="461" y="222" width="10" height="10" fill="#8A6A3A"/>
+<rect x="396" y="128" width="20" height="10" fill="#D9DEDB"/><rect x="401" y="128" width="10" height="10" fill="#8A6A3A"/>
+<rect x="396" y="150" width="20" height="10" fill="#D9DEDB"/><rect x="401" y="150" width="10" height="10" fill="#8A6A3A"/>
+<rect x="570" y="118" width="82" height="92" rx="4" fill="#AEB9B4"/><rect x="577" y="124" width="75" height="80" rx="2" fill="#C6CFCB"/>
+<rect x="556" y="60" width="40" height="40" rx="3" fill="#C6CFCB"/><circle cx="576" cy="80" r="11" fill="#16241F"/><text x="576" y="113" class="silk">BOOT</text>
+<rect x="556" y="230" width="40" height="40" rx="3" fill="#C6CFCB"/><circle cx="576" cy="250" r="11" fill="#16241F"/><text x="576" y="224" class="silk">EN</text>
+</symbol></svg>
+<svg class="wide" viewBox="0 0 1120 559" role="group" aria-label="ESP32 開發板，各個零件連到對應的功能說明"><g transform="translate(0 96) scale(1.15)" aria-hidden="true"><use href="#devkit" width="640" height="328"/><rect class="led" x="520" y="92" width="16" height="10" fill="#FF5A47"/><g class="plug"><path d="M740 164C860 164 880 236 1010 236S1180 120 1400 120H2400" fill="none" stroke="#16241F" stroke-width="17"/><rect x="652" y="126" width="14" height="76" fill="#AEB9B4"/><path d="M666 122h64l22 24v36l-22 24h-64z" fill="#16241F"/></g></g><g class="callouts"><a href="#settings"><g transform="translate(0 96) scale(1.15)"><rect class="part" x="4" y="66" width="66" height="196" rx="3"/></g><path class="halo" d="M41.4 199.5V58"/><path class="lead-line" d="M41.4 199.5V58"/><circle class="dot" cx="41.4" cy="199.5" r="4"/><text class="label" x="2" y="20">設定</text><text class="sub" x="2" y="43">Wi-Fi 與裝置名稱</text></a>
+<a href="#status"><g transform="translate(0 96) scale(1.15)"><rect class="part" x="102" y="122" width="88" height="88" rx="3"/></g><path class="halo" d="M179.055 257V58"/><path class="lead-line" d="M179.055 257V58"/><circle class="dot" cx="179.055" cy="257" r="4"/><text class="label" x="170" y="20">狀態</text><text class="sub" x="170" y="43">型號、記憶體、溫度</text></a>
+<a href="#files"><g transform="translate(0 96) scale(1.15)"><rect class="part" x="208" y="150" width="68" height="60" rx="3"/></g><path class="halo" d="M247.825 326V487.2L172 505.2"/><path class="lead-line" d="M247.825 326V487.2L172 505.2"/><circle class="dot" cx="247.825" cy="326" r="4"/><text class="label" x="118" y="529">檔案</text><text class="sub" x="118" y="552">編輯、上傳、執行</text></a>
+<a href="#firmware"><g transform="translate(0 96) scale(1.15)"><rect class="part" x="208" y="150" width="68" height="60" rx="3"/></g><path class="halo" d="M316.48 326V487.2V505.2"/><path class="lead-line" d="M316.48 326V487.2V505.2"/><circle class="dot" cx="316.48" cy="326" r="4"/><text class="label" x="300" y="529">韌體</text><text class="sub" x="300" y="552">燒錄、備份、清除</text></a>
+<a href="#serial"><g transform="translate(0 96) scale(1.15)"><rect class="part" x="424" y="133" width="62" height="62" rx="3"/></g><path class="halo" d="M522.79 268.5V58"/><path class="lead-line" d="M522.79 268.5V58"/><circle class="dot" cx="522.79" cy="268.5" r="4"/><text class="label" x="505" y="20">序列埠輸出</text><text class="sub" x="505" y="43">看輸出、送指令</text></a>
+<a href="#connect-help"><g transform="translate(0 96) scale(1.15)"><rect class="part" x="552" y="56" width="48" height="48" rx="3"/><rect class="part" x="552" y="226" width="48" height="48" rx="3"/></g><path class="halo" d="M660.1 397.3V487.2V505.2"/><path class="lead-line" d="M660.1 397.3V487.2V505.2"/><circle class="dot" cx="660.1" cy="397.3" r="4"/><text class="label" x="645" y="529">連不上板子時</text><text class="sub" x="645" y="552">BOOT 和 EN 按鈕</text></a></g></svg>
+<svg class="tall" viewBox="0 0 343 520" role="group" aria-label="ESP32 開發板，各個零件連到對應的功能說明"><g transform="translate(196.8 8) scale(0.6) rotate(90)" aria-hidden="true"><use href="#devkit" width="640" height="328"/><rect class="led" x="520" y="92" width="16" height="10" fill="#FF5A47"/><g class="plug"><path d="M740 164H1400" fill="none" stroke="#16241F" stroke-width="17"/><rect x="652" y="126" width="14" height="76" fill="#AEB9B4"/><path d="M666 122h64l22 24v36l-22 24h-64z" fill="#16241F"/></g></g><g class="callouts"><a href="#settings"><g transform="translate(196.8 8) scale(0.6) rotate(90)"><rect class="part" x="4" y="66" width="66" height="196" rx="3"/></g><path class="halo" d="M142.8 29.6H212"/><path class="lead-line" d="M142.8 29.6H212"/><circle class="dot" cx="142.8" cy="29.6" r="4"/><text class="label" x="220" y="35">設定</text><text class="sub" x="220" y="58">Wi-Fi 與裝置名稱</text></a>
+<a href="#status"><g transform="translate(196.8 8) scale(0.6) rotate(90)"><rect class="part" x="102" y="122" width="88" height="88" rx="3"/></g><path class="halo" d="M112.8 101.42H204L212 91"/><path class="lead-line" d="M112.8 101.42H204L212 91"/><circle class="dot" cx="112.8" cy="101.42" r="4"/><text class="label" x="220" y="96">狀態</text><text class="sub" x="220" y="119">型號、記憶體、溫度</text></a>
+<a href="#files"><g transform="translate(196.8 8) scale(0.6) rotate(90)"><rect class="part" x="208" y="150" width="68" height="60" rx="3"/></g><path class="halo" d="M97.2 137.3H204L212 147"/><path class="lead-line" d="M97.2 137.3H204L212 147"/><circle class="dot" cx="97.2" cy="137.3" r="4"/><text class="label" x="220" y="152">檔案</text><text class="sub" x="220" y="175">編輯、上傳、執行</text></a>
+<a href="#firmware"><g transform="translate(196.8 8) scale(0.6) rotate(90)"><rect class="part" x="208" y="150" width="68" height="60" rx="3"/></g><path class="halo" d="M97.2 173.12H204L212 203"/><path class="lead-line" d="M97.2 173.12H204L212 203"/><circle class="dot" cx="97.2" cy="173.12" r="4"/><text class="label" x="220" y="208">韌體</text><text class="sub" x="220" y="231">燒錄、備份、清除</text></a>
+<a href="#serial"><g transform="translate(196.8 8) scale(0.6) rotate(90)"><rect class="part" x="424" y="133" width="62" height="62" rx="3"/></g><path class="halo" d="M106.8 280.76H212"/><path class="lead-line" d="M106.8 280.76H212"/><circle class="dot" cx="106.8" cy="280.76" r="4"/><text class="label" x="220" y="286">序列埠輸出</text><text class="sub" x="220" y="309">看輸出、送指令</text></a>
+<a href="#connect-help"><g transform="translate(196.8 8) scale(0.6) rotate(90)"><rect class="part" x="552" y="56" width="48" height="48" rx="3"/><rect class="part" x="552" y="226" width="48" height="48" rx="3"/></g><path class="halo" d="M148.8 352.4H212"/><path class="lead-line" d="M148.8 352.4H212"/><circle class="dot" cx="148.8" cy="352.4" r="4"/><text class="label" x="220" y="358">連不上板子時</text><text class="sub" x="220" y="381">BOOT 和 EN 按鈕</text></a></g></svg>
+  </div>
+</div>
+
+<main id="main">
+
+<section id="window" class="wrap">
+  <h2>一個視窗，四個頁面</h2>
+  <p class="lead">左邊選連接埠和頁面，右邊操作，下方一直看得到板子的輸出。換頁時輸出不會消失。</p>
+  <figure>
+    <picture>
+      <source media="(max-width: 640px)" srcset="images/window-mobile.svg" width="400" height="640">
+      <img src="images/window.svg" width="1180" height="812" alt="主視窗。左側是連接埠、鮑率、連線按鈕和四個頁面的選單；右側是狀態頁，列出 flash 配置、晶片資訊和執行狀態；下方是序列埠輸出。">
+    </picture>
+    <figcaption>本頁的操作畫面都是示意圖，數值為範例。</figcaption>
+  </figure>
+</section>
+
+<section id="status" class="wrap">
+  <h2>狀態：看懂手上這塊板子</h2>
+  <p class="lead">不確定板子裡裝了什麼，就先讀取晶片資訊。工具會把 flash 裡每一塊的用途和大小畫成一張圖。點一塊，看看它是做什麼的。</p>
+
+  <div class="flash">
+    <div class="map" role="group" aria-label="Flash 配置，共 4 MB">
+      <button type="button" class="free" aria-pressed="false" aria-label="未使用，4 KB" data-name="未使用" data-at="0x0" data-size="4 KB" data-text="ESP32 的開機程式從 0x1000 開始，前面這一小段空著。"></button>
+      <button type="button" class="boot" aria-pressed="false" aria-label="bootloader，28 KB" data-name="bootloader" data-at="0x1000" data-size="28 KB" data-text="開機程式。晶片通電後先執行它，再由它載入韌體。"></button>
+      <button type="button" class="boot" aria-pressed="false" aria-label="分割表，4 KB" data-name="分割表" data-at="0x8000" data-size="4 KB" data-text="記錄後面每一塊的名稱、位址和大小。工具就是讀它來畫出這張圖。"></button>
+      <button type="button" class="data" aria-pressed="false" aria-label="nvs，24 KB" data-name="nvs" data-at="0x9000" data-size="24 KB" data-text="韌體存放少量設定的地方，斷電後仍會保留。"></button>
+      <button type="button" class="data" aria-pressed="false" aria-label="phy_init，4 KB" data-name="phy_init" data-at="0xF000" data-size="4 KB" data-text="無線電的初始化參數。"></button>
+      <button type="button" class="app" aria-pressed="true" data-name="factory" data-at="0x10000" data-size="1.94 MB" data-text="韌體本體。MicroPython，或你自己編譯的程式，就放在這裡。"><b>factory</b><span>1.94 MB</span></button>
+      <button type="button" class="fs" aria-pressed="false" data-name="vfs" data-at="0x200000" data-size="2 MB" data-text="檔案系統。在「檔案」頁看到的 main.py 就存在這裡。"><b>vfs</b><span>2 MB</span></button>
+    </div>
+    <div class="ends" aria-hidden="true"><span>0x0</span><span>0x400000</span></div>
+    <div class="segment" aria-live="polite">
+      <p class="segment-name">factory</p>
+      <p class="segment-text">韌體本體。MicroPython，或你自己編譯的程式，就放在這裡。</p>
+      <p class="segment-at">從 <span>0x10000</span> 開始，大小 <span>1.94 MB</span></p>
+    </div>
+  </div>
+
+  <div class="two">
+    <div>
+      <h3>讀取晶片資訊</h3>
+      <p>裝什麼韌體都能讀，空的板子也可以。讀取時會重置板子。</p>
+      <ul>
+        <li>晶片型號、版本和支援的功能</li>
+        <li>MAC 位址、石英振盪器頻率、flash 廠牌與容量</li>
+        <li>目前韌體的名稱、版本、編譯時間和 ESP-IDF 版本</li>
+        <li>Secure Boot 和 flash 加密有沒有啟用</li>
+      </ul>
+    </div>
+    <div>
+      <h3>讀取執行狀態</h3>
+      <p>板子上要有 MicroPython。讀取時會中斷正在執行的程式。</p>
+      <ul>
+        <li>記憶體和檔案空間用了多少</li>
+        <li>CPU 頻率、晶片溫度、已執行多久、上次為什麼重新啟動</li>
+        <li>連上哪個 Wi-Fi、IP 位址和訊號強弱</li>
+        <li>基地台有沒有開啟</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="settings" class="wrap side">
+  <figure>
+    <picture>
+      <source media="(max-width: 640px)" srcset="images/settings-mobile.svg" width="400" height="498">
+      <img src="images/settings.svg" width="640" height="498" loading="lazy" alt="設定頁。裝置名稱填了 room-sensor，Wi-Fi 名稱的選單打開，列出三個掃描到的網路和訊號強度。">
+    </picture>
+  </figure>
+  <div>
+    <h2><span>設定：</span><span>填表單就能連上 Wi-Fi</span></h2>
+    <p>按「掃描」，板子會找出附近的 Wi-Fi，並依訊號強度列出來。挑一個、填密碼、儲存，之後每次開機都會自動連線。</p>
+    <ul>
+      <li>設定裝置在網路上的名稱</li>
+      <li>讓板子自己開一個 Wi-Fi 基地台</li>
+      <li>CPU 頻率可選 80、160 或 240 MHz</li>
+      <li>名稱或密碼的格式不對，存檔前就會指出是哪一欄</li>
+    </ul>
+    <p>不想用了，按「移除板子上的設定」就會全部清掉，你自己寫的程式不受影響。</p>
+    <p class="note">Wi-Fi 密碼以明碼存在板子裡，拿到板子的人都讀得到。</p>
+  </div>
+</section>
+
+<section id="files" class="wrap">
+  <h2>檔案：直接改板子上的程式</h2>
+  <p class="lead">左邊是板子上的檔案，點兩下就能在右邊編輯。改完先執行看看，沒問題再存回板子。</p>
+  <figure>
+    <picture>
+      <source media="(max-width: 640px)" srcset="images/files-mobile.svg" width="400" height="600">
+      <img src="images/files.svg" width="1000" height="440" loading="lazy" alt="檔案頁。左邊列出 boot.py、main.py 等檔案和大小，右邊的編輯器開著 main.py，內容是讀取溫濕度的 MicroPython 程式。">
+    </picture>
+  </figure>
+  <div class="three">
+    <div>
+      <h3>編輯</h3>
+      <p>編輯器有行號、Python 語法上色和自動縮排，可以同時開好幾個檔案。還沒儲存的檔案會標示出來，關閉前也會提醒。</p>
+    </div>
+    <div>
+      <h3>執行</h3>
+      <p>按 F5 直接執行編輯器裡的內容，不必先存檔。輸出和錯誤訊息顯示在下方，按「停止」就能中斷。</p>
+    </div>
+    <div>
+      <h3>傳輸</h3>
+      <p>可以一次上傳多個檔案，也能下載、重新命名、刪除和建立資料夾。上傳的檔案和板子上的同名時，會先問你要不要覆蓋。</p>
+    </div>
+  </div>
+</section>
+
+<section id="firmware" class="band">
+  <div class="wrap">
+    <h2>韌體：燒錄前先檢查檔案</h2>
+    <p class="lead">寫錯位址，板子就開不了機。所以工具會先讀韌體檔的內容，判斷它是給哪顆晶片用的、該寫到哪裡，再讓你確認。</p>
+    <ol class="steps">
+      <li>
+        <img src="images/flash-1-choose.svg" width="440" height="280" loading="lazy" alt="燒錄表單。選好韌體檔後，下方顯示檔案大小和適用晶片，寫入位址自動填入 0x1000。">
+        <h3>選擇檔案</h3>
+        <p>選好 .bin 檔，寫入位址會自動填好。看不出是哪種韌體時，會請你自己填。</p>
+      </li>
+      <li>
+        <img src="images/flash-2-confirm.svg" width="440" height="280" loading="lazy" alt="確認視窗，說明要寫入的檔案、位址，以及原本的內容會被覆蓋。預設停在取消。">
+        <h3>確認內容</h3>
+        <p>列出檔名、位址和會被覆蓋的範圍。預設停在「取消」，不會因為多按一次 Enter 就開始寫。</p>
+      </li>
+      <li>
+        <img src="images/flash-3-write.svg" width="440" height="280" loading="lazy" alt="燒錄進行中，側邊欄顯示 62% 的進度條，右邊是燒錄過程的訊息。">
+        <h3>寫入</h3>
+        <p>側邊顯示進度，過程的訊息都留在輸出區。還沒寫完時，視窗不會讓你關掉。</p>
+      </li>
+      <li>
+        <img src="images/flash-4-verified.svg" width="440" height="280" loading="lazy" alt="燒錄完成，畫面顯示已燒錄並通過驗證。">
+        <h3>驗證</h3>
+        <p>寫完會比對板子上的內容和檔案是否一致，通過後自動重新啟動板子。</p>
+      </li>
+    </ol>
+    <div class="two">
+      <div>
+        <h3>型號不對就不寫入</h3>
+        <p>把 ESP32-S3 的韌體燒到 ESP32，工具會停下來並告訴你原因，板子的內容不會改變。</p>
+        <img src="images/flash-mismatch.svg" width="440" height="196" loading="lazy" alt="錯誤視窗：這個韌體是給 ESP32-S3 用的，但接上的是 ESP32。沒有寫入任何資料。">
+      </div>
+      <div>
+        <h3>備份與清除</h3>
+        <p>「備份整個 flash」會把板子上的所有內容存成一個檔案，換韌體前先備份，之後就能燒回同一塊板子。</p>
+        <p>「清除整個 flash」適合換成另一種韌體，或想從頭開始的時候。清除後要重新燒錄韌體，板子才能使用。</p>
+        <p class="note">備份檔裡也包含板子上存過的 Wi-Fi 密碼，請小心保管。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="serial" class="wrap side flip">
+  <div>
+    <h2><span>序列埠輸出：</span><span>看板子印出什麼</span></h2>
+    <p>輸出區固定在視窗下方。黑色是板子印出來的內容，藍色是工具自己的訊息，一眼就能分開。</p>
+    <ul>
+      <li>輸入文字按 Enter 送到板子，按上下鍵找回輸入過的內容</li>
+      <li>「中斷程式」送出 Ctrl-C，MicroPython 會停下來等你輸入指令</li>
+      <li>「重新啟動」重置板子，讓程式從頭執行</li>
+      <li>鮑率從 9600 到 921600 都能選</li>
+    </ul>
+  </div>
+  <figure>
+    <picture>
+      <source media="(max-width: 640px)" srcset="images/serial-mobile.svg" width="400" height="340">
+      <img src="images/serial.svg" width="720" height="340" loading="lazy" alt="序列埠輸出區。顯示溫濕度讀數、程式中斷後的 MicroPython 提示符號，以及輸入框裡正要送出的指令。">
+    </picture>
+  </figure>
+</section>
+
+<section id="effects" class="wrap">
+  <h2>每個操作會對板子做什麼</h2>
+  <p class="lead">有些操作會讓板子重新開機，或中斷正在跑的程式。動手之前可以先查這張表。</p>
+  <table>
+    <thead><tr><th scope="col">操作</th><th scope="col">板子需要的韌體</th><th scope="col">對板子的影響</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">讀取晶片資訊</th><td data-label="需要的韌體">都可以</td><td data-label="影響">重置板子</td></tr>
+      <tr><th scope="row">讀取執行狀態</th><td data-label="需要的韌體">MicroPython</td><td data-label="影響">中斷正在執行的程式</td></tr>
+      <tr><th scope="row">儲存設定</th><td data-label="需要的韌體">MicroPython</td><td data-label="影響">中斷程式，寫入設定檔並立即套用</td></tr>
+      <tr><th scope="row">瀏覽、編輯、執行檔案</th><td data-label="需要的韌體">MicroPython</td><td data-label="影響">中斷正在執行的程式</td></tr>
+      <tr><th scope="row">備份 flash</th><td data-label="需要的韌體">都可以</td><td data-label="影響">重置板子，內容不變</td></tr>
+      <tr><th scope="row">燒錄、清除 flash</th><td data-label="需要的韌體">都可以</td><td data-label="影響">重置板子，並改變 flash 的內容</td></tr>
+      <tr><th scope="row">看序列埠輸出</th><td data-label="需要的韌體">都可以</td><td data-label="影響">沒有影響</td></tr>
+    </tbody>
+  </table>
+  <p>程式被中斷後，按「重新啟動」就會從頭執行。</p>
+</section>
+
+<section id="start" class="wrap side flip">
+  <div>
+    <h2>從接上 USB 開始</h2>
+    <ol class="plain">
+      <li><h3>接上開發板</h3><p>用可以傳資料的 USB 線接到電腦。只能充電的線不行。</p></li>
+      <li><h3>選連接埠</h3><p>認得出 USB 晶片的連接埠會排在最前面，並標出名稱，例如 CP210x 或 CH340。</p></li>
+      <li><h3>按「連線」</h3><p>接著到「狀態」頁讀取晶片資訊，看看板子裡裝了什麼。</p></li>
+    </ol>
+    <h3>手邊沒有板子</h3>
+    <p>連接埠選「模擬裝置」就能試用每一頁。畫面和操作都相同，只是數值不是真的，也不能用來確認程式在板子上會不會動。</p>
+  </div>
+  <figure>
+    <img src="images/connect.svg" width="400" height="330" loading="lazy" alt="側邊欄的連接埠選單，依序列出 COM5 CP210x、COM8 CH340、COM1 和模擬裝置。">
+  </figure>
+</section>
+
+<section id="connect-help" class="wrap">
+  <h2>連不上板子時</h2>
+  <dl>
+    <div><dt>清單裡沒有板子</dt><dd>換一條可以傳資料的 USB 線，或安裝板子 USB 晶片（CP210x 或 CH340）的驅動程式。</dd></div>
+    <div><dt>連接埠被占用</dt><dd>關閉 Arduino IDE、Thonny 等正在使用連接埠的程式，再連線一次。</dd></div>
+    <div><dt>無法進入燒錄模式</dt><dd>按住板子上的 BOOT，按一下 EN（有些板子標示 RESET），放開 BOOT，再試一次。</dd></div>
+  </dl>
+</section>
+
+</main>
+
+<footer id="progress">
+  <div class="wrap two">
+    <div>
+      <h2>目前進度</h2>
+      <p>版本 0.1.0，開發中，尚未開放下載。</p>
+      <p>上面介紹的功能已經用內建的模擬裝置測試過，還沒有在實際的開發板上驗證。</p>
+    </div>
+    <div>
+      <h3>執行環境</h3>
+      <ul>
+        <li>Windows 電腦</li>
+        <li>Python 3.10 以上</li>
+        <li>第一次啟動要連上網路，會自動安裝需要的套件</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script>
+const map = document.querySelector(".map");
+const show = (selector, text) => { document.querySelector(selector).textContent = text; };
+map.addEventListener("click", (event) => {
+  const picked = event.target.closest("button");
+  if (!picked) return;
+  for (const b of map.children) b.setAttribute("aria-pressed", b === picked);
+  const { name, text, at, size } = picked.dataset;
+  show(".segment-name", name);
+  show(".segment-text", text);
+  show(".segment-at span:first-child", at);
+  show(".segment-at span:last-child", size);
+});
+</script>
+</body>
+</html>

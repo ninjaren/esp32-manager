@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-Hant" viewBox="0 0 440 196" width="440" height="196" font-family="'Microsoft JhengHei UI','Microsoft JhengHei','PingFang TC','Noto Sans TC','Noto Sans CJK TC',sans-serif"><title>示意圖：韌體型號不符，工具拒絕寫入</title><style>text{white-space:pre}.m{font-family:'Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace,'Microsoft JhengHei UI','PingFang TC','Noto Sans TC'}</style><rect x="0" y="0" width="440" height="196" fill="#D3DBD7"/>
+<rect x="20.5" y="20.5" width="399" height="155" fill="#FAFBFA" stroke="#9FADA7" stroke-width="1"/>
+<rect x="21" y="21" width="398" height="31" fill="#fff"/>
+<text x="34" y="41" font-size="13" fill="#16241F">無法完成</text>
+<path d="M396 32l9 9m0 -9l-9 9" stroke="#16241F"/>
+<path d="M57 71l18 32h-36z" fill="#C79A3B" stroke="#C79A3B" stroke-width="3" stroke-linejoin="round"/>
+<path d="M57 82v10m0 4v3" stroke="#16241F" stroke-width="2.6"/>
+<text x="94" y="82" font-size="13.5" fill="#16241F">這個韌體是給 ESP32-S3 用的，但接上的是</text>
+<text x="94" y="102" font-size="13.5" fill="#16241F">ESP32。沒有寫入任何資料。</text>
+<rect x="348.5" y="130.5" width="55" height="29" fill="#FAFBFA" stroke="#9FADA7" stroke-width="1" rx="4"/>
+<text x="376" y="149.8" font-size="13" fill="#16241F" text-anchor="middle">關閉</text>
+<rect x="348" y="130" width="56" height="30" fill="none" stroke="#0E4F3F" stroke-width="2" rx="4"/>
+<rect x="0.5" y="0.5" width="439" height="195" fill="none" stroke="#9FADA7" stroke-width="1"/></svg>

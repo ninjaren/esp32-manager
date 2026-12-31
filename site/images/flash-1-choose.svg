@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-Hant" viewBox="0 0 440 280" width="440" height="280" font-family="'Microsoft JhengHei UI','Microsoft JhengHei','PingFang TC','Noto Sans TC','Noto Sans CJK TC',sans-serif"><title>示意圖：選擇韌體檔後，自動填好寫入位址</title><style>text{white-space:pre}.m{font-family:'Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace,'Microsoft JhengHei UI','PingFang TC','Noto Sans TC'}</style><rect x="0" y="0" width="440" height="280" fill="#E4E9E7"/>
+<text x="20" y="38" font-size="16" fill="#16241F" font-weight="600">燒錄</text>
+<text x="20" y="77" font-size="13.5" fill="#16241F">韌體檔</text>
+<rect x="92.5" y="56.5" width="235" height="31" fill="#FAFBFA" stroke="#9FADA7" stroke-width="1" rx="4"/>
+<text x="103" y="77" font-size="14" fill="#8D9A95"></text>
+<clipPath id="c"><rect x="96" y="57" width="228" height="30"/></clipPath><g clip-path="url(#c)">
+<text x="320" y="77" font-size="14" fill="#16241F" text-anchor="end">ESP32_GENERIC-20250809-v1.26.0.bin</text>
+</g>
+<rect x="336.5" y="57.5" width="83" height="29" fill="#FAFBFA" stroke="#9FADA7" stroke-width="1" rx="4"/>
+<text x="378" y="76.8" font-size="13" fill="#16241F" text-anchor="middle">選擇檔案</text>
+<text x="92" y="110" font-size="13.5" fill="#51625B">1.66 MB。ESP32 的韌體，從 bootloader 開始。</text>
+<text x="20" y="147" font-size="13.5" fill="#16241F">寫入位址</text>
+<rect x="92.5" y="126.5" width="327" height="31" fill="#FAFBFA" stroke="#9FADA7" stroke-width="1" rx="4"/>
+<text x="103" y="147" font-size="14" fill="#16241F">0x1000</text>
+<text x="20" y="187" font-size="13.5" fill="#16241F">燒錄速度</text>
+<rect x="92.5" y="166.5" width="327" height="31" fill="#FAFBFA" stroke="#9FADA7" stroke-width="1" rx="4"/>
+<text x="103" y="187" font-size="14" fill="#16241F">460800（建議）</text>
+<path d="M398 180l4 4l4 -4" stroke="#16241F" stroke-width="1.6" fill="none"/>
+<rect x="92.5" y="208.5" width="17" height="17" fill="#FAFBFA" stroke="#71827B" stroke-width="1" rx="3"/>
+<text x="117" y="222" font-size="13" fill="#16241F">寫入前先清除整個 flash</text>
+<rect x="20.5" y="236.5" width="81" height="29" fill="#0E4F3F" stroke="#0E4F3F" stroke-width="1" rx="4"/>
+<text x="61" y="255.8" font-size="13" fill="#FFFFFF" text-anchor="middle">燒錄韌體</text>
+<rect x="112.5" y="236.5" width="186.95" height="29" fill="#FAFBFA" stroke="#9FADA7" stroke-width="1" rx="4"/>
+<text x="205.975" y="255.8" font-size="13" fill="#16241F" text-anchor="middle">前往 MicroPython 下載頁</text>
+<rect x="0.5" y="0.5" width="439" height="279" fill="none" stroke="#9FADA7" stroke-width="1"/></svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-Hant" viewBox="0 0 400 498" width="400" height="498" font-family="'Microsoft JhengHei UI','Microsoft JhengHei','PingFang TC','Noto Sans TC','Noto Sans CJK TC',sans-serif"><title>示意圖：設定頁，正在從掃描結果挑選 Wi-Fi</title><style>text{white-space:pre}.m{font-family:'Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace,'Microsoft JhengHei UI','PingFang TC','Noto Sans TC'}</style><rect x="0" y="0" width="400" height="498" fill="#E4E9E7"/>
+<text x="16" y="44" font-size="24" fill="#16241F" font-weight="700">設定</text>
+<rect x="289.5" y="20.5" width="94" height="29" fill="#0E4F3F" stroke="#0E4F3F" stroke-width="1" rx="4"/>
+<text x="336.5" y="39.8" font-size="13" fill="#FFFFFF" text-anchor="middle">儲存到板子</text>
+<rect x="184.5" y="20.5" width="94" height="29" fill="#FAFBFA" stroke="#9FADA7" stroke-width="1" rx="4"/>
+<text x="231.5" y="39.8" font-size="13" fill="#16241F" text-anchor="middle">從板子讀取</text>
+<text x="16" y="82" font-size="13.5" fill="#51625B">找到 3 個 Wi-Fi，從名稱欄的選單挑選。</text>
+<text x="16" y="120" font-size="16" fill="#16241F" font-weight="600">一般</text>
+<text x="16" y="154" font-size="13.5" fill="#16241F">裝置名稱</text>
+<rect x="88.5" y="133.5" width="295" height="31" fill="#FAFBFA" stroke="#9FADA7" stroke-width="1" rx="4"/>
+<text x="99" y="154" font-size="14" fill="#16241F">room-sensor</text>
+<text x="16" y="194" font-size="13.5" fill="#16241F">CPU 頻率</text>
+<rect x="88.5" y="173.5" width="295" height="31" fill="#FAFBFA" stroke="#9FADA7" stroke-width="1" rx="4"/>
+<text x="99" y="194" font-size="14" fill="#16241F">160 MHz</text>
+<path d="M362 187l4 4l4 -4" stroke="#16241F" stroke-width="1.6" fill="none"/>
+<text x="16" y="240" font-size="16" fill="#16241F" font-weight="600">Wi-Fi</text>
+<rect x="16.5" y="252.5" width="17" height="17" fill="#0E4F3F" stroke="#0E4F3F" stroke-width="1" rx="3"/>
+<path d="M20.5 261.5l3 3l6 -6.5" stroke="#fff" stroke-width="2" fill="none"/>
+<text x="41" y="266" font-size="13" fill="#16241F">開機時連上 Wi-Fi</text>
+<text x="16" y="302" font-size="13.5" fill="#16241F">名稱</text>
+<rect x="88" y="281" width="232" height="32" fill="#FAFBFA" stroke="#0E4F3F" stroke-width="2" rx="4"/>
+<text x="99" y="302" font-size="14" fill="#8D9A95">Wi-Fi 名稱</text>
+<path d="M298 295l4 4l4 -4" stroke="#8D9A95" stroke-width="1.6" fill="none"/>
+<rect x="328.5" y="282.5" width="55" height="29" fill="#FAFBFA" stroke="#9FADA7" stroke-width="1" rx="4"/>
+<text x="356" y="301.8" font-size="13" fill="#16241F" text-anchor="middle">掃描</text>
+<text x="16" y="342" font-size="13.5" fill="#16241F">密碼</text>
+<text x="16" y="442" font-size="16" fill="#16241F" font-weight="600">基地台</text>
+<rect x="16.5" y="456.5" width="17" height="17" fill="#FAFBFA" stroke="#71827B" stroke-width="1" rx="3"/>
+<text x="41" y="470" font-size="13" fill="#16241F">讓板子自己開一個 Wi-Fi 基地台</text>
+<rect x="88.5" y="315.5" width="249" height="91" fill="#FAFBFA" stroke="#C3CDC8" stroke-width="1"/>
+<rect x="89" y="316" width="248" height="30" fill="#0E4F3F"/>
+<text x="99" y="336" font-size="13.5" fill="#fff">Demo-Home（-48 dBm）</text>
+<text x="99" y="366" font-size="13.5" fill="#16241F">Demo-Office（-67 dBm）</text>
+<text x="99" y="396" font-size="13.5" fill="#16241F">Demo-Guest（-80 dBm，沒有密碼）</text>
+<rect x="0.5" y="0.5" width="399" height="497" fill="none" stroke="#9FADA7" stroke-width="1"/></svg>

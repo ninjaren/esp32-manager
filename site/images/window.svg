@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-Hant" viewBox="0 0 1180 812" width="1180" height="812" font-family="'Microsoft JhengHei UI','Microsoft JhengHei','PingFang TC','Noto Sans TC','Noto Sans CJK TC',sans-serif"><title>示意圖：主視窗的狀態頁</title><style>text{white-space:pre}.m{font-family:'Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace,'Microsoft JhengHei UI','PingFang TC','Noto Sans TC'}</style><rect x="0" y="0" width="1180" height="812" fill="#E4E9E7"/>
+<rect x="0" y="0" width="1180" height="32" fill="#FFFFFF"/>
+<text x="14" y="21" font-size="13" fill="#16241F">ESP32 管理工具</text>
+<path d="M0 5h10" transform="translate(1060 11)" stroke="#16241F" fill="none"/>
+<path d="M.5 .5h9v9h-9z" transform="translate(1106 11)" stroke="#16241F" fill="none"/>
+<path d="M0 0l10 10M10 0l-10 10" transform="translate(1152 11)" stroke="#16241F" fill="none"/>
+<rect x="0" y="32" width="248" height="780" fill="#0E4F3F"/>
+<text x="16" y="73" font-size="23" fill="#fff" font-weight="700">ESP32</text>
+<text x="16" y="107" font-size="13" fill="#DCE8E3">連接埠</text>
+<rect x="16.5" y="115.5" width="215" height="31" fill="none" stroke="#3F7565" stroke-width="1" rx="4"/>
+<text x="27" y="136" font-size="14" fill="#DCE8E3">COM5  CP210x</text>
+<path d="M210 129l4 4l4 -4" stroke="#DCE8E3" stroke-width="1.6" fill="none"/>
+<text x="16" y="166" font-size="13" fill="#DCE8E3">鮑率</text>
+<rect x="16.5" y="175.5" width="215" height="31" fill="none" stroke="#3F7565" stroke-width="1" rx="4"/>
+<text x="27" y="196" font-size="14" fill="#DCE8E3">115200</text>
+<path d="M210 189l4 4l4 -4" stroke="#DCE8E3" stroke-width="1.6" fill="none"/>
+<rect x="16.5" y="217.5" width="127" height="29" fill="#C79A3B" stroke="#C79A3B" stroke-width="1" rx="4"/>
+<text x="80" y="236.8" font-size="13" fill="#16241F" font-weight="600" text-anchor="middle">中斷連線</text>
+<rect x="150.5" y="217.5" width="81" height="29" fill="none" stroke="#3F7565" stroke-width="1" rx="4"/>
+<text x="191" y="236.8" font-size="13" fill="#DCE8E3" text-anchor="middle">重新整理</text>
+<rect x="0" y="266" width="248" height="39" fill="#0A3B2F"/>
+<rect x="0" y="266" width="4" height="39" fill="#C79A3B"/>
+<text x="18" y="291" font-size="15" fill="#fff" font-weight="600">狀態</text>
+<text x="18" y="334" font-size="15" fill="#DCE8E3">設定</text>
+<text x="18" y="377" font-size="15" fill="#DCE8E3">檔案</text>
+<text x="18" y="420" font-size="15" fill="#DCE8E3">韌體</text>
+<text x="16" y="794" font-size="13" fill="#DCE8E3">已連線</text>
+<text x="272" y="74" font-size="24" fill="#16241F" font-weight="700">狀態</text>
+<rect x="1048.5" y="50.5" width="107" height="29" fill="#0E4F3F" stroke="#0E4F3F" stroke-width="1" rx="4"/>
+<text x="1102" y="69.8" font-size="13" fill="#FFFFFF" text-anchor="middle">讀取執行狀態</text>
+<rect x="928.5" y="50.5" width="107" height="29" fill="#0E4F3F" stroke="#0E4F3F" stroke-width="1" rx="4"/>
+<text x="982" y="69.8" font-size="13" fill="#FFFFFF" text-anchor="middle">讀取晶片資訊</text>
+<text x="272" y="112" font-size="16" fill="#16241F" font-weight="600">Flash 配置（4 MB）</text>
+<defs><pattern id="h" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0v6" stroke="#C3CDC8" stroke-width="2"/></pattern></defs>
+<rect x="272.5" y="124.5" width="13" height="61" fill="#FAFBFA" stroke="#E4E9E7" stroke-width="1"/>
+<rect x="272" y="124" width="14" height="62" fill="url(#h)"/>
+<rect x="286.5" y="124.5" width="13" height="61" fill="#5B6B65" stroke="#E4E9E7" stroke-width="1"/>
+<rect x="300.5" y="124.5" width="13" height="61" fill="#5B6B65" stroke="#E4E9E7" stroke-width="1"/>
+<rect x="314.5" y="124.5" width="13" height="61" fill="#C79A3B" stroke="#E4E9E7" stroke-width="1"/>
+<rect x="328.5" y="124.5" width="13" height="61" fill="#C79A3B" stroke="#E4E9E7" stroke-width="1"/>
+<rect x="342.5" y="124.5" width="399.54" height="61" fill="#0E4F3F" stroke="#E4E9E7" stroke-width="1"/>
+<text x="350" y="145" font-size="14" fill="#fff">factory</text>
+<text x="350" y="174" font-size="14" fill="#fff">1.94 MB</text>
+<rect x="743.04" y="124.5" width="412.46" height="61" fill="#33708F" stroke="#E4E9E7" stroke-width="1"/>
+<text x="750.54" y="145" font-size="14" fill="#fff">vfs</text>
+<text x="750.54" y="174" font-size="14" fill="#fff">2 MB</text>
+<text x="272" y="204" font-size="13" fill="#51625B">0x0</text>
+<text x="1156" y="204" font-size="13" fill="#51625B" text-anchor="end">0x400000</text>
+<text x="272" y="246" font-size="16" fill="#16241F" font-weight="600">晶片</text>
+<text x="272" y="276" font-size="13.5" fill="#51625B">型號</text>
+<text x="390" y="276" font-size="13.5" fill="#16241F">ESP32-D0WD-V3 (revision v3.1)</text>
+<text x="272" y="300" font-size="13.5" fill="#51625B">功能</text>
+<text x="390" y="300" font-size="13.5" fill="#16241F">Wi-Fi、BT、Dual Core + LP Core、240MHz</text>
+<text x="272" y="324" font-size="13.5" fill="#51625B">韌體（factory）</text>
+<text x="390" y="324" font-size="13.5" fill="#16241F">micropython v1.26.0</text>
+<text x="390" y="343" font-size="13.5" fill="#16241F">編譯於 Aug 09 2025，ESP-IDF v5.4.2</text>
+<text x="272" y="367" font-size="13.5" fill="#51625B">MAC 位址</text>
+<text x="390" y="367" font-size="13.5" fill="#16241F">24:0A:C4:12:34:56</text>
+<text x="272" y="391" font-size="13.5" fill="#51625B">石英振盪器</text>
+<text x="390" y="391" font-size="13.5" fill="#16241F">40 MHz</text>
+<text x="272" y="415" font-size="13.5" fill="#51625B">Flash 晶片</text>
+<text x="390" y="415" font-size="13.5" fill="#16241F">Winbond（ID 1640EF）</text>
+<text x="272" y="439" font-size="13.5" fill="#51625B">Secure Boot</text>
+<text x="390" y="439" font-size="13.5" fill="#16241F">未啟用</text>
+<text x="272" y="463" font-size="13.5" fill="#51625B">Flash 加密</text>
+<text x="390" y="463" font-size="13.5" fill="#16241F">未啟用</text>
+<text x="724" y="246" font-size="16" fill="#16241F" font-weight="600">執行狀態</text>
+<text x="724" y="276" font-size="13.5" fill="#51625B">MicroPython</text>
+<text x="828" y="276" font-size="13.5" fill="#16241F">1.26.0</text>
+<text x="724" y="301" font-size="13.5" fill="#51625B">CPU 頻率</text>
+<text x="828" y="301" font-size="13.5" fill="#16241F">160 MHz</text>
+<text x="724" y="326" font-size="13.5" fill="#51625B">記憶體</text>
+<text x="828" y="326" font-size="13.5" fill="#16241F">已用 38.3 KB，剩下 125.7 KB</text>
+<rect x="828" y="334" width="314" height="7" fill="#D3DBD7" rx="3"/>
+<rect x="828" y="334" width="72.22" height="7" fill="#0E4F3F" rx="3"/>
+<text x="724" y="365" font-size="13.5" fill="#51625B">檔案空間</text>
+<text x="828" y="365" font-size="13.5" fill="#16241F">已用 36 KB，剩下 1.96 MB</text>
+<rect x="828" y="373" width="314" height="7" fill="#D3DBD7" rx="3"/>
+<rect x="828" y="373" width="6.28" height="7" fill="#0E4F3F" rx="3"/>
+<text x="724" y="404" font-size="13.5" fill="#51625B">晶片溫度</text>
+<text x="828" y="404" font-size="13.5" fill="#16241F">47.8 °C（晶片內部，會比室溫高）</text>
+<text x="724" y="429" font-size="13.5" fill="#51625B">已執行</text>
+<text x="828" y="429" font-size="13.5" fill="#16241F">2 小時 14 分</text>
+<text x="724" y="454" font-size="13.5" fill="#51625B">Wi-Fi</text>
+<text x="828" y="454" font-size="13.5" fill="#16241F">已連上 Demo-Home</text>
+<text x="828" y="473" font-size="13.5" fill="#16241F">192.168.4.23，訊號強（-48 dBm）</text>
+<text x="272" y="554" font-size="16" fill="#16241F" font-weight="600">序列埠輸出</text>
+<rect x="1074.5" y="534.5" width="81" height="29" fill="#FAFBFA" stroke="#9FADA7" stroke-width="1" rx="4"/>
+<text x="1115" y="553.8" font-size="13" fill="#16241F" text-anchor="middle">重新啟動</text>
+<rect x="986.5" y="534.5" width="81" height="29" fill="#FAFBFA" stroke="#9FADA7" stroke-width="1" rx="4"/>
+<text x="1027" y="553.8" font-size="13" fill="#16241F" text-anchor="middle">中斷程式</text>
+<rect x="924.5" y="534.5" width="55" height="29" fill="#FAFBFA" stroke="#9FADA7" stroke-width="1" rx="4"/>
+<text x="952" y="553.8" font-size="13" fill="#16241F" text-anchor="middle">清除</text>
+<rect x="838.5" y="540.5" width="17" height="17" fill="#0E4F3F" stroke="#0E4F3F" stroke-width="1" rx="3"/>
+<path d="M842.5 549.5l3 3l6 -6.5" stroke="#fff" stroke-width="2" fill="none"/>
+<text x="863" y="554" font-size="13" fill="#16241F">自動捲動</text>
+<rect x="272.5" y="572.5" width="883" height="183" fill="#FAFBFA" stroke="#C3CDC8" stroke-width="1"/>
+<text x="280" y="593" font-size="13" fill="#33708F" class="m">已連線到 COM5  CP210x</text>
+<text x="280" y="612" font-size="13" fill="#16241F" class="m">rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)</text>
+<text x="280" y="631" font-size="13" fill="#16241F" class="m"></text>
+<text x="280" y="650" font-size="13" fill="#16241F" class="m">溫度 24.6 濕度 58.2</text>
+<text x="280" y="669" font-size="13" fill="#16241F" class="m">溫度 24.6 濕度 58.3</text>
+<text x="280" y="688" font-size="13" fill="#16241F" class="m">溫度 24.7 濕度 58.1</text>
+<rect x="272.5" y="764.5" width="819" height="31" fill="#FAFBFA" stroke="#9FADA7" stroke-width="1" rx="4"/>
+<text x="283" y="785" font-size="14" fill="#8D9A95">輸入文字後按 Enter 送到板子</text>
+<rect x="1100.5" y="765.5" width="55" height="29" fill="#FAFBFA" stroke="#9FADA7" stroke-width="1" rx="4"/>
+<text x="1128" y="784.8" font-size="13" fill="#16241F" text-anchor="middle">傳送</text>
+<rect x="0.5" y="0.5" width="1179" height="811" fill="none" stroke="#9FADA7" stroke-width="1"/></svg>

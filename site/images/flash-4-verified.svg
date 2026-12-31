@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-Hant" viewBox="0 0 440 280" width="440" height="280" font-family="'Microsoft JhengHei UI','Microsoft JhengHei','PingFang TC','Noto Sans TC','Noto Sans CJK TC',sans-serif"><title>示意圖：燒錄完成並通過驗證</title><style>text{white-space:pre}.m{font-family:'Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace,'Microsoft JhengHei UI','PingFang TC','Noto Sans TC'}</style><rect x="0" y="0" width="440" height="280" fill="#E4E9E7"/>
+<rect x="0" y="0" width="150" height="280" fill="#0E4F3F"/>
+<text x="18" y="39" font-size="15" fill="#DCE8E3">狀態</text>
+<text x="18" y="82" font-size="15" fill="#DCE8E3">設定</text>
+<text x="18" y="125" font-size="15" fill="#DCE8E3">檔案</text>
+<rect x="0" y="143" width="150" height="39" fill="#0A3B2F"/>
+<rect x="0" y="143" width="4" height="39" fill="#C79A3B"/>
+<text x="18" y="168" font-size="15" fill="#fff" font-weight="600">韌體</text>
+<text x="16" y="256" font-size="13" fill="#DCE8E3">已連線</text>
+<text x="166" y="40" font-size="22" fill="#16241F" font-weight="700">韌體</text>
+<text x="166" y="68" font-size="13.5" fill="#16241F">已燒錄 ESP32_GENERIC-20250809-</text>
+<text x="166" y="88" font-size="13.5" fill="#16241F">v1.26.0.bin，並通過驗證。</text>
+<text x="166" y="132" font-size="15" fill="#16241F" font-weight="600">序列埠輸出</text>
+<rect x="166.5" y="144.5" width="257" height="119" fill="#FAFBFA" stroke="#C3CDC8" stroke-width="1"/>
+<text x="174" y="165" font-size="12.5" fill="#33708F" class="m">Verifying written data...</text>
+<text x="174" y="184" font-size="12.5" fill="#33708F" class="m">Hash of data verified.</text>
+<text x="174" y="203" font-size="12.5" fill="#33708F" class="m">Hard resetting via RTS pin...</text>
+<rect x="0.5" y="0.5" width="439" height="279" fill="none" stroke="#9FADA7" stroke-width="1"/></svg>

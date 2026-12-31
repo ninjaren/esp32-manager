@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-Hant" viewBox="0 0 440 280" width="440" height="280" font-family="'Microsoft JhengHei UI','Microsoft JhengHei','PingFang TC','Noto Sans TC','Noto Sans CJK TC',sans-serif"><title>示意圖：燒錄前的確認視窗，預設停在取消</title><style>text{white-space:pre}.m{font-family:'Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace,'Microsoft JhengHei UI','PingFang TC','Noto Sans TC'}</style><rect x="0" y="0" width="440" height="280" fill="#D3DBD7"/>
+<rect x="20.5" y="20.5" width="399" height="239" fill="#FAFBFA" stroke="#9FADA7" stroke-width="1"/>
+<rect x="21" y="21" width="398" height="31" fill="#fff"/>
+<text x="34" y="41" font-size="13" fill="#16241F">燒錄韌體</text>
+<path d="M396 32l9 9m0 -9l-9 9" stroke="#16241F"/>
+<path d="M57 71l18 32h-36z" fill="#C79A3B" stroke="#C79A3B" stroke-width="3" stroke-linejoin="round"/>
+<path d="M57 82v10m0 4v3" stroke="#16241F" stroke-width="2.6"/>
+<text x="94" y="82" font-size="13.5" fill="#16241F">要把 ESP32_GENERIC-20250809-v1.26.0.bin</text>
+<text x="94" y="102" font-size="13.5" fill="#16241F">寫到 0x1000 嗎？</text>
+<text x="94" y="131" font-size="13.5" fill="#16241F">寫入範圍內原本的內容會被覆蓋，無法復原。</text>
+<text x="94" y="160" font-size="13.5" fill="#16241F">過程中不要拔掉 USB 線。</text>
+<rect x="348.5" y="214.5" width="55" height="29" fill="#FAFBFA" stroke="#9FADA7" stroke-width="1" rx="4"/>
+<text x="376" y="233.8" font-size="13" fill="#16241F" text-anchor="middle">取消</text>
+<rect x="348" y="214" width="56" height="30" fill="none" stroke="#0E4F3F" stroke-width="2" rx="4"/>
+<rect x="256.5" y="214.5" width="81" height="29" fill="#FAFBFA" stroke="#9FADA7" stroke-width="1" rx="4"/>
+<text x="297" y="233.8" font-size="13" fill="#16241F" text-anchor="middle">燒錄韌體</text>
+<rect x="0.5" y="0.5" width="439" height="279" fill="none" stroke="#9FADA7" stroke-width="1"/></svg>

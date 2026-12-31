@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:lang="zh-Hant" viewBox="0 0 440 280" width="440" height="280" font-family="'Microsoft JhengHei UI','Microsoft JhengHei','PingFang TC','Noto Sans TC','Noto Sans CJK TC',sans-serif"><title>示意圖：燒錄進行中，側邊顯示進度</title><style>text{white-space:pre}.m{font-family:'Cascadia Mono',Consolas,Menlo,'DejaVu Sans Mono',monospace,'Microsoft JhengHei UI','PingFang TC','Noto Sans TC'}</style><rect x="0" y="0" width="440" height="280" fill="#E4E9E7"/>
+<rect x="0" y="0" width="150" height="280" fill="#0E4F3F"/>
+<text x="18" y="39" font-size="15" fill="#DCE8E3">狀態</text>
+<text x="18" y="82" font-size="15" fill="#DCE8E3">設定</text>
+<text x="18" y="125" font-size="15" fill="#DCE8E3">檔案</text>
+<rect x="0" y="143" width="150" height="39" fill="#0A3B2F"/>
+<rect x="0" y="143" width="4" height="39" fill="#C79A3B"/>
+<text x="18" y="168" font-size="15" fill="#fff" font-weight="600">韌體</text>
+<text x="16" y="234" font-size="13" fill="#DCE8E3">燒錄韌體（62%）</text>
+<rect x="16" y="246" width="118" height="7" fill="#0A3B2F" rx="3"/>
+<rect x="16" y="246" width="73.16" height="7" fill="#C79A3B" rx="3"/>
+<text x="166" y="40" font-size="22" fill="#16241F" font-weight="700">韌體</text>
+<text x="166" y="66" font-size="15" fill="#16241F" font-weight="600">序列埠輸出</text>
+<rect x="166.5" y="78.5" width="257" height="185" fill="#FAFBFA" stroke="#C3CDC8" stroke-width="1"/>
+<text x="174" y="99" font-size="12.5" fill="#33708F" class="m">Connecting...</text>
+<text x="174" y="118" font-size="12.5" fill="#33708F" class="m">Detecting chip type... ESP32</text>
+<text x="174" y="137" font-size="12.5" fill="#33708F" class="m">Uploading stub flasher...</text>
+<text x="174" y="156" font-size="12.5" fill="#33708F" class="m">Running stub flasher...</text>
+<text x="174" y="175" font-size="12.5" fill="#33708F" class="m">Stub flasher running.</text>
+<text x="174" y="194" font-size="12.5" fill="#33708F" class="m">Changing baud rate...</text>
+<text x="174" y="213" font-size="12.5" fill="#33708F" class="m">Changed.</text>
+<text x="174" y="232" font-size="12.5" fill="#33708F" class="m">Configuring flash size...</text>
+<text x="174" y="251" font-size="12.5" fill="#33708F" class="m">Flash will be erased...</text>
+<rect x="0.5" y="0.5" width="439" height="279" fill="none" stroke="#9FADA7" stroke-width="1"/></svg>
