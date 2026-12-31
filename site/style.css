@@ -147,7 +147,7 @@ footer { background: var(--shield); padding-block: 72px; }
   body { font-size: 16px; }
   .wrap { width: calc(100% - 32px); }
   .top { padding-block: 16px; }
-  nav { gap: 2px 20px; font-size: 0.95rem; }
+  nav { gap: 2px 12px; font-size: 0.9rem; }
   .intro { padding-block: 24px 32px; }
   .board { padding-bottom: 0; }
   .board .wide { display: none; }
